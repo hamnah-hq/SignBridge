@@ -1,0 +1,14 @@
+mediapipe==0.10.21
+opencv-python>=4.8
+numpy
+pandas
+scikit-learn>=1.2
+matplotlib
+seaborn
+joblib
+pillow>=9.1
+arabic-reshaper
+python-bidi>=0.4.2
+gTTS        # optional: only needed if you add speech output
+pytest      # optional: only needed to run the tests
+tabulate

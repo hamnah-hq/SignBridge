@@ -1,0 +1,46 @@
+{
+  "split_mode": "by_person",
+  "test_persons": [
+    "p4"
+  ],
+  "n_train_rows": 3182,
+  "n_test_rows": 544,
+  "rf": {
+    "accuracy": 0.7169117647058824,
+    "precision_macro": 0.7041902704283364,
+    "recall_macro": 0.6498390206284943,
+    "f1_macro": 0.6248850979146003,
+    "latency_ms_per_prediction": 78.12532449985156
+  },
+  "mlp": {
+    "accuracy": 0.7867647058823529,
+    "precision_macro": 0.788933825922769,
+    "recall_macro": 0.7384605745132061,
+    "f1_macro": 0.7375644254583462,
+    "latency_ms_per_prediction": 2.7661974998773076
+  },
+  "leave_one_person_out": {
+    "MLP": {
+      "accuracy_mean": 0.86,
+      "accuracy_std": 0.075,
+      "f1_macro_mean": 0.847,
+      "f1_macro_std": 0.092
+    },
+    "Random Forest": {
+      "accuracy_mean": 0.865,
+      "accuracy_std": 0.15,
+      "f1_macro_mean": 0.837,
+      "f1_macro_std": 0.187
+    }
+  },
+  "random_split_accuracy_optimistic": {
+    "Random Forest": 0.989,
+    "MLP": 0.983
+  },
+  "realtime_performance": {
+    "model": "mlp",
+    "frames": 7423,
+    "mean_processing_ms_per_frame": 62.0,
+    "approx_fps_from_processing_time": 16.1
+  }
+}
